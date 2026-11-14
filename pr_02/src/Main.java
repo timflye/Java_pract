@@ -15,7 +15,6 @@ public class Main {
             return;
         }
 
-        // Интерактивный режим (меню)
         while (true) {
             System.out.println("\nВыберите задачу:");
             System.out.println("1 - Наименьшее и наибольшее из трех чисел");
@@ -102,7 +101,6 @@ public class Main {
         }
     }
 
-    // ================= РЕЖИМ АРГУМЕНТОВ =================
     public static void runFromArgs(String[] args) {
         if (args.length < 1) return;
         int taskNumber = Integer.parseInt(args[0]);
