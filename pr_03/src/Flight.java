@@ -7,7 +7,6 @@ public class Flight {
     private String to;
     private int seats;
 
-    // Конструктор
     public Flight(String code, String from, String to, int seats) {
 
         if (code == null || code.trim().isEmpty()) {
