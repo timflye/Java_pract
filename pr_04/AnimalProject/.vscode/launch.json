@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "App",
+            "projectName": "AnimalProject_a9442be"
+        },
+        {
+            "type": "java",
+            "name": "Запуск App",
+            "request": "launch",
+            "mainClass": "App",
+            "projectName": "AnimalProject"
+        }
+    ]
+}

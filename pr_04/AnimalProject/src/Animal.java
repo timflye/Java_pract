@@ -9,9 +9,9 @@ public class Animal {
         this.age = age;
     }
 
-    // Метод вывода информации
+    // Метод вывода информации      System.out.println("Имя: " 
     public final void info() {
-        System.out.println("Имя: " + name + ", возраст: " + age);
+  + name + ", возраст: " + age);
     }
 
     // Метод поведения
