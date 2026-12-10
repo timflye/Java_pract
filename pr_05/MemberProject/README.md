@@ -1,18 +1,30 @@
-## Getting Started
+# MemberProject с JUnit 5
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## Требования
+- JDK 17 или новее
+- Apache Maven
+- Visual Studio Code
+- Расширения VS Code: Extension Pack for Java и Maven for Java
 
-## Folder Structure
+## Запуск тестов в терминале VS Code
+Откройте корневую папку проекта (там, где находится pom.xml), затем выполните:
 
-The workspace contains two folders by default, where:
+```bash
+mvn test
+```
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Запуск через интерфейс VS Code
+1. Откройте папку проекта в VS Code.
+2. Дождитесь импорта Maven-проекта.
+3. Откройте `src/test/java/MemberProjectTest.java`.
+4. Используйте ссылки Run Test / Debug Test над тестовым классом или методами.
+5. Либо откройте панель Testing и запустите все тесты.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## Запуск основной программы
+В терминале из корневой папки:
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+```bash
+mvn compile
+```
 
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+Затем можно запустить `App.java` через Run в редакторе VS Code.

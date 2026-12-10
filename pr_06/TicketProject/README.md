@@ -1,18 +1,20 @@
-## Getting Started
+# TicketBooking: запуск JUnit-тестов в VS Code
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## Структура
+- `src/main/java` — исходные классы программы.
+- `src/test/java` — автоматические тесты JUnit 5.
+- `pom.xml` — Maven-конфигурация и зависимость JUnit 5.
 
-## Folder Structure
+## Запуск
+Откройте в VS Code папку `TicketBooking_Maven`, в которой находится `pom.xml`.
+В терминале выполните:
 
-The workspace contains two folders by default, where:
+```powershell
+mvn test
+```
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+Maven скачает JUnit 5 (при первом запуске нужен интернет), скомпилирует программу и выполнит тесты.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## Что проверяется
+- `InputUtilsTest`: обработка номера рейса и номера места.
+- `TicketTest`: допустимые и недопустимые места, геттеры и вывод при бронировании.
