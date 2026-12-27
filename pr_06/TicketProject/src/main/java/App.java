@@ -13,7 +13,7 @@ public class App {
     public static void main(String[] args) {
 
         while (true) {
-            System.out.println("\n=== СИСТЕМА БРОНИРОВАНИЯ БИЛЕТОВ ===");
+            System.out.println("\nСИСТЕМА БРОНИРОВАНИЯ БИЛЕТОВ");
             System.out.println("1. book - забронировать билет");
             System.out.println("2. parseFlight - проверить номер рейса");
             System.out.println("3. debug - переключить режим отладки");
@@ -88,7 +88,7 @@ public class App {
                 + " | " + message + System.lineSeparator();
 
         Files.writeString(
-                Path.of("log.txt"),
+                Path.of("log.txt"), 
                 line,
                 StandardCharsets.UTF_8,
                 StandardOpenOption.CREATE,

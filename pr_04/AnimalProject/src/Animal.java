@@ -9,11 +9,10 @@ public class Animal {
         this.age = age;
     }
 
-    // Метод вывода информации      System.out.println("Имя: " 
-    public final void info() {
-  + name + ", возраст: " + age);
+    // Метод вывода информации
+    public final void info() { System.out.println("Имя: "+ name + ", возраст: " + age);
     }
-
+    
     // Метод поведения
     public void speak() {
         System.out.println("Животное издаёт звук.");
